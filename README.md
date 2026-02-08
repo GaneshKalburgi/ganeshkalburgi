@@ -1,7 +1,18 @@
 ## Hi there 👋
 # 💫 About Me:
-I am pursuing MCA i want to become data analytics 
+I’m a Data Analytics fresher with a strong interest in turning raw data into meaningful insights. I enjoy working with data to identify patterns, solve problems, and support data-driven decision-making.
+I have hands-on experience with Excel, SQL, Python, Tableau, and Power BI, and I’ve worked on real-world datasets (including Kaggle projects) to perform data cleaning, analysis, and visualization. My projects focus on creating clear dashboards, uncovering trends, and presenting insights in a simple and actionable way.
+I’m continuously improving my skills through practical projects, certifications, and hands-on training programs. I’m especially interested in roles where I can contribute as a Junior Data Analyst / Data Analyst Trainee and grow in a professional analytics environment.
 
+📊 Skills:
+>Data Cleaning & Data Analysis
+>Excel (Pivot Tables, Functions)
+>SQL (Queries, Joins)
+>Python (Pandas, NumPy, basic visualization)
+>Tableau & Power BI (Interactive Dashboards)
+
+🚀 Goal:
+To start my career in data analytics and help organizations make smarter decisions using data.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/GANESH KALBURGI) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ganeshkalburgi321@gmail.com) 
